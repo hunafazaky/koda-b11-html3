@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta name="description" content="Form survey perokok.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survey Perokok</title>
+</head>
+
+<body>
+  <form action="index.html">
+    <div>
+      <div>
+        <label for="name">Siapa nama anda?</label>
+      </div>
+      <input type="text" name="name" id="name">
+    </div>
+    <div>
+      <div>
+        <label for="age">Berapa umur anda?</label>
+      </div>
+      <input type="number" name="age" id="age">
+    </div>
+    <div>
+      <div>
+        <label>Apa jenis kelamin anda?</label>
+      </div>
+      <input type="radio" name="sex" id="sex-l" value="m">
+      <label for="sex-l">Laki-laki</label>
+      <input type="radio" name="sex" id="sex-p" value="f">
+      <label for="sex-p">Perempuan</label>
+    </div>
+    <div>
+      <div>
+        <label>Apakah anda perokok?</label>
+      </div>
+      <input type="radio" name="cigarette" id="cigarette-true" value="true">
+      <label for="cigarette-true">Ya</label>
+      <input type="radio" name="cigarette" id="cigarette-false" value="false">
+      <label for="cigarette-false">Tidak</label>
+    </div>
+    <div>
+      <div>
+        <label>Jika anda perokok, rokok apa yang pernah anda coba?</label>
+      </div>
+      <div>
+        <input type="checkbox" name="cigarette-brand" id="cigarette-brand-ggf" value="Gudang Garam Filter">
+        <label for="cigarette-brand-ggf">Gudang Garam Filter</label>
+      </div>
+      <div>
+        <input type="checkbox" name="cigarette-brand" id="cigarette-brand-ls" value="Lucky Strike">
+        <label for="cigarette-brand-ls">Lucky Strike</label>
+      </div>
+      <div>
+        <input type="checkbox" name="cigarette-brand" id="cigarette-brand-m" value="Malboro">
+        <label for="cigarette-brand-m">Malboro</label>
+      </div>
+      <div>
+        <input type="checkbox" name="cigarette-brand" id="cigarette-brand-e" value="Esse">
+        <label for="cigarette-brand-e">Esse</label>
+      </div>
+    </div>
+    <div>
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </div>
+  </form>
+</body>
+
+</html>
