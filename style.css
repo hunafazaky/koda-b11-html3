@@ -64,6 +64,12 @@ a:hover {
   border: 1px solid black;
 }
 
+.table-box {
+  background-color: aliceblue;
+  padding: 20px;
+  border-radius: 10px;
+  min-height: 400px;
+}
 table,
 th,
 td {
