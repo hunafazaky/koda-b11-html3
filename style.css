@@ -1,20 +1,46 @@
 body {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: lightblue;
 }
 
 body > form > div {
+  background-color: aliceblue;
   margin-bottom: 8px;
+  border-radius: 10px;
+  min-height: 100px;
+  padding: 20px;
+}
+
+body > form > div:first-child {
+  border-top: 3px solid black;
+}
+
+input {
+  margin-top: 20px;
+}
+
+input[type="text"],
+input[type="number"] {
+  border: none;
+  background-color: aliceblue;
+  border-bottom: 1px solid black;
+  width: 100%;
+  padding-top: 20px;
+  font-size: large;
+}
+
+div > label:first-child {
+  font-weight: bold;
+}
+
+input:active,
+input:focus {
+  outline: none;
+  border-bottom: 2px solid coral;
 }
 
 h1 {
-  text-align: center;
-}
-
-form {
-  background-color: aliceblue;
-  border: 1px solid black;
-  border-radius: 8px;
-  padding: 16px;
+  font-size: x-large;
 }
 
 a {
@@ -34,7 +60,7 @@ a {
 
 button:hover,
 a:hover {
-  background-color: white;
+  /* background-color: white; */
   border: 1px solid black;
 }
 
@@ -62,4 +88,13 @@ table {
 
 .minihead {
   width: 50px;
+}
+
+button[type="submit"] {
+  background-color: green;
+  color: white;
+}
+
+button[type="reset"] {
+  background-color: coral;
 }
