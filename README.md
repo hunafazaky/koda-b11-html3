@@ -6,7 +6,13 @@ Ini adalah file HTML yang berisi form perkenalan singkat dan survey perokok.
 
 ## Preview
 
-![img-preview](./assets/preview.png)
+### Form
+
+![img-preview](./assets/preview-form.png)
+
+### Table
+
+![img-preview](./assets/preview-table.png)
 
 ## Tags
 
@@ -58,6 +64,38 @@ File ini mengimplementasikan beberapa tag HTML beserta dengan atributnya sebagai
 
   Merupakan tag untuk memberikan struktur dan format block.
 
+- `<table></table>`
+
+  Merupakan tag untuk membuat tabel.
+
+- `<thead></thead>`
+
+  Merupakan tag untuk membuat header pada tabel.
+
+- `<tbody></tbody>`
+
+  Merupakan tag untuk membuat konten pada tabel.
+
+- `<tr></tr>`
+
+  Merupakan tag untuk membuat baris pada tabel.
+
+- `<th></th>`
+
+  Merupakan tag untuk membuat kolom header pada tabel.
+
+- `<td></td>`
+
+  Merupakan tag untuk memberikan kolom data baru di dalam baris.
+
+- `<br>`
+
+  Merupakan tag untuk pindah ke line baru.
+
+- `<a href=""></a>`
+
+  Merupakan tag untuk menambahkan link yang saat ditekan akan menuju ke halaman lain.
+
 ## Attribute
 
 - `action=""`
@@ -83,3 +121,19 @@ File ini mengimplementasikan beberapa tag HTML beserta dengan atributnya sebagai
 - `value=""`
 
   Atribut milik `input` yang berisi data yang akan dikirim, merupakan atribut wajib untuk checkbox dan radio-button.
+
+- `colspan=""`
+
+  Atribute milik `th` untuk menggabungkan dua kolom atau lebih.
+
+- `rowspan=""`
+
+  Atribute milik `th` untuk menggabungkan dua baris atau lebih.
+
+- `border=""`
+
+  Atribute milik `table` untuk memberikan garis tepi pada table.
+
+- `width=""`
+
+  Atribute milik `table` dan `th` untuk menentukan lebar.
